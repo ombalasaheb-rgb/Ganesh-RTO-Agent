@@ -1,0 +1,6 @@
+{
+  "name": "Viraj Online Services",
+  "description": "Viraj Online Services (Viraj Online Centre), Solapur — All RTO online and offline work done here. Learning Licence, Driving Licence, Heavy Vehicle Licence, Vehicle RC, NOC, Fitness & Tax.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
